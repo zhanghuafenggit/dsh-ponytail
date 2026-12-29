@@ -1,0 +1,63 @@
+{
+  "name": "@zhanghuafenggit/dsh-ponytail",
+  "version": "1.0.0",
+  "description": "Ponytail 开发规范 · 基于 DietrichGebert/ponytail 的独立 DSH 适配，支持分组启停。",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhanghuafenggit/dsh-ponytail.git"
+  },
+  "homepage": "https://github.com/zhanghuafenggit/dsh-ponytail#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "ponytail",
+    "code-review"
+  ],
+  "main": "./lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "icon.svg",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1 || 3.20.2-alpha.3 || ~3.21.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "3.21.0"
+  }
+}

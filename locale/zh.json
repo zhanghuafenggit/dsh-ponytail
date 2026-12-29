@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ponytail 开发规范",
+    "description": "基于 DietrichGebert/ponytail 的独立适配。按组启停最小改动、代码审查、测试和交付规范。"
+  }
+}
