@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Ponytail coding guidelines",
-    "description": "Independent adaptation of DietrichGebert/ponytail. Toggle four Chinese prompt sections for implementation, review, testing and delivery."
+    "description": "Independent adaptation of DietrichGebert/ponytail and pstack by Lauren Tan (@poteto). Toggle four Chinese guidelines independently. Advanced workflows are off by default."
   }
 }

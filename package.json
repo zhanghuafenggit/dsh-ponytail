@@ -1,7 +1,7 @@
 {
   "name": "@zhanghuafenggit/dsh-ponytail",
-  "version": "1.0.0",
-  "description": "Ponytail 开发规范 · 基于 DietrichGebert/ponytail 的独立 DSH 适配，支持分组启停。",
+  "version": "1.1.0",
+  "description": "Ponytail 开发规范 · 参考 DietrichGebert/ponytail 和 Lauren Tan 的 pstack，支持四组指引与可选的高级工作流。",
   "type": "module",
   "license": "MIT",
   "repository": {
